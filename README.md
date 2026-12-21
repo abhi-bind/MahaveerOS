@@ -6,7 +6,7 @@
 
 ## Screenshots
 
-### Desktop & Custom Branding
+### Desktop Environment
 ![MahaveerOS Desktop](desktop_ss.png)
 
 ### System Info (`fastfetch`)
